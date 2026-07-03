@@ -1,0 +1,96 @@
+// Masonry gallery images. `span` gives the masonry its varied rhythm.
+export const galleryCategories = [
+  'All',
+  'Kitchens',
+  'Bedrooms',
+  'Media Walls',
+  'Feature Walls',
+  'Flooring',
+]
+
+export const gallery = [
+  {
+    id: 1,
+    category: 'Kitchens',
+    span: 'tall',
+    alt: 'Bespoke matte kitchen with island and pendant lighting',
+    src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 2,
+    category: 'Media Walls',
+    span: 'normal',
+    alt: 'Modern media wall with electric fireplace and shelving',
+    src: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 3,
+    category: 'Bedrooms',
+    span: 'normal',
+    alt: 'Fitted wardrobe with sliding doors and warm interior lighting',
+    src: 'https://images.unsplash.com/photo-1611967164521-abae8fba4668?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 4,
+    category: 'Feature Walls',
+    span: 'tall',
+    alt: 'Slatted timber feature wall in a contemporary lounge',
+    src: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 5,
+    category: 'Flooring',
+    span: 'normal',
+    alt: 'Herringbone engineered wood flooring in a bright room',
+    src: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 6,
+    category: 'Kitchens',
+    span: 'normal',
+    alt: 'Shaker style kitchen with brass hardware',
+    src: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 7,
+    category: 'Bedrooms',
+    span: 'tall',
+    alt: 'Luxury walk-in wardrobe with island storage',
+    src: 'https://images.unsplash.com/photo-1558211583-d26f610c1eb1?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 8,
+    category: 'Media Walls',
+    span: 'normal',
+    alt: 'Living room media wall with ambient LED lighting',
+    src: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 9,
+    category: 'Feature Walls',
+    span: 'normal',
+    alt: 'Panelled accent wall behind a bed',
+    src: 'https://images.unsplash.com/photo-1616627981447-6a4d99d3a4c9?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 10,
+    category: 'Kitchens',
+    span: 'tall',
+    alt: 'Open plan kitchen with large island and bar stools',
+    src: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 11,
+    category: 'Flooring',
+    span: 'normal',
+    alt: 'Wide plank light oak flooring in a hallway',
+    src: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 12,
+    category: 'Bedrooms',
+    span: 'normal',
+    alt: 'Calm bedroom with fitted storage and soft lighting',
+    src: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80',
+  },
+]
